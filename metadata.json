@@ -1,0 +1,6 @@
+{
+  "name": "Account Prioritiser",
+  "description": "Intelligent B2B account prioritisation tool that scores prospects against your Ideal Customer Profile and business signals to generate a ranked Top 20 weekly contact list with AI explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
